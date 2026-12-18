@@ -7,5 +7,10 @@ dados antes e depois da de criptografia
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/7299b2f3-6566-4376-82b4-7b7664382765" />
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/5bf3bc8e-c4eb-4d21-bd68-92d354205832" />
 
+## Keylogger
+ código usado no vscode/python para criar um Keylooger para a capturar de teclas de um ataque e transforma-lo em um .txt( com a observação de ignorar algumas teclas afim de deixar mais limpo o arquivo)
+ <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/01da8cde-08c3-4137-9b7b-bd22bacfc580" />
+
+
 
 
