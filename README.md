@@ -10,6 +10,9 @@ dados antes e depois da de criptografia
 ## Keylogger
  código usado no vscode/python para criar um Keylooger para a capturar de teclas de um ataque e transforma-lo em um .txt( com a observação de ignorar algumas teclas afim de deixar mais limpo o arquivo)
  <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/01da8cde-08c3-4137-9b7b-bd22bacfc580" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/fdde22c7-6cb0-402e-b4af-a7a07581d17d" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/ae0cecba-3996-4016-b2ca-597ce962b0d8" />
+
 
 
 
